@@ -1,0 +1,145 @@
+:root {
+  --bg: #f5f7ff;
+  --card: #ffffff;
+  --text: #13213a;
+  --subtle: #5d6b85;
+  --accent: #3366ff;
+  --ok: #0d7a39;
+  --danger: #b1261f;
+  --shadow: 0 14px 38px rgba(19, 33, 58, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top left, #d8e2ff 0%, var(--bg) 52%);
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 40px 20px 50px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.badge {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.8vw, 2.6rem);
+}
+
+.subtitle {
+  margin: 14px auto 0;
+  color: var(--subtle);
+  max-width: 700px;
+  line-height: 1.55;
+}
+
+.rates-panel {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+.panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+#refreshBtn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 600;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+#refreshBtn:hover {
+  transform: translateY(-1px);
+}
+
+#refreshBtn:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+
+.status {
+  margin: 14px 0 18px;
+  color: var(--subtle);
+}
+
+.status.ok {
+  color: var(--ok);
+}
+
+.status.error {
+  color: var(--danger);
+}
+
+.rates-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.rate-card {
+  border: 1px solid #dbe3ff;
+  border-radius: 12px;
+  padding: 14px;
+  background: linear-gradient(165deg, #ffffff 0%, #f7f9ff 100%);
+}
+
+.rate-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.currency-name {
+  margin: 8px 0 10px;
+  color: var(--subtle);
+  font-size: 0.88rem;
+}
+
+.value {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+@media (max-width: 560px) {
+  .panel-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

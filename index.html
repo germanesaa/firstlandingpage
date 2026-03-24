@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USD Exchange Rates | South America</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="badge">Live Currency Snapshot</p>
+        <h1>USD to Local Currency Rates</h1>
+        <p class="subtitle">
+          Track the current exchange rates for Brazil, Venezuela, Colombia, and
+          Chile in one place.
+        </p>
+      </section>
+
+      <section class="rates-panel">
+        <div class="panel-top">
+          <h2>Current rates (1 USD)</h2>
+          <button id="refreshBtn" type="button">Refresh</button>
+        </div>
+
+        <p id="status" class="status">Loading latest rates...</p>
+
+        <div id="ratesGrid" class="rates-grid" aria-live="polite">
+          <article class="rate-card" data-code="BRL">
+            <h3>Brazil</h3>
+            <p class="currency-name">Brazilian Real (BRL)</p>
+            <p class="value">--</p>
+          </article>
+          <article class="rate-card" data-code="VES">
+            <h3>Venezuela</h3>
+            <p class="currency-name">Venezuelan Bolivar (VES)</p>
+            <p class="value">--</p>
+          </article>
+          <article class="rate-card" data-code="COP">
+            <h3>Colombia</h3>
+            <p class="currency-name">Colombian Peso (COP)</p>
+            <p class="value">--</p>
+          </article>
+          <article class="rate-card" data-code="CLP">
+            <h3>Chile</h3>
+            <p class="currency-name">Chilean Peso (CLP)</p>
+            <p class="value">--</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
